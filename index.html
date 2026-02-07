@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Escorpio en Llamas</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #111;
+            color: #fff;
+            text-align: center;
+        }
+
+        /* MENU */
+        header {
+            background-color: #000;
+            padding: 15px 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        header a {
+            color: #ffa500;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        header a:hover {
+            color: #ff4500;
+        }
+
+        /* BANNER */
+        .banner {
+            background-image: url("https://images.unsplash.com/photo-1544025162-d76694265947");
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding-top: 60px;
+        }
+
+        .banner h1 {
+            font-size: 60px;
+            color: #ff4500;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 5px #000;
+        }
+
+        .banner p {
+            font-size: 20px;
+            max-width: 700px;
+            background-color: rgba(0,0,0,0.6);
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .btn {
+            margin-top: 25px;
+            padding: 15px 30px;
+            background-color: #ffa500;
+            color: #000;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 30px;
+        }
+
+        .btn:hover {
+            background-color: #ff4500;
+            color: #fff;
+        }
+
+        /* SEÇÕES */
+        section {
+            padding: 80px 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        h2 {
+            color: #ffa500;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            font-size: 18px;
+        }
+
+        li {
+            margin: 10px 0;
+        }
+
+        footer {
+            background-color: #000;
+            padding: 20px;
+            font-size: 14px;
+            color: #ccc;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- MENU -->
+    <header>
+        <a href="#inicio">Inicio</a>
+        <a href="#restaurante">Restaurante</a>
+        <a href="#menu">Menú</a>
+        <a href="#contacto">Contacto</a>
+    </header>
+
+    <!-- BANNER -->
+    <div class="banner" id="inicio">
+        <h1>Escorpio en Llamas</h1>
+        <p>
+            Un restaurante ficticio donde el fuego y el sabor se encuentran.
+            Carnes a la parrilla, ambiente acogedor y una experiencia única.
+        </p>
+        <a href="#menu" class="btn">Ver Menú</a>
+    </div>
+
+    <!-- SOBRE -->
+    <section id="restaurante">
+        <h2>Sobre el Restaurante</h2>
+        <p>
+            Escorpio en Llamas es un restaurante ficticio creado para un trabajo escolar.
+            El objetivo es representar un restaurante especializado en carnes a la parrilla,
+            utilizando un diseño moderno y organizado.
+        </p>
+    </section>
+
+    <!-- MENU -->
+    <section id="menu">
+        <h2>Nuestras Especialidades</h2>
+        <ul>
+            <li>🔥 Asado de res a la parrilla</li>
+            <li>🍗 Pollo a la parrilla</li>
+            <li>🥩 Chorizo artesanal</li>
+            <li>🥗 Guarniciones tradicionales</li>
+            <li>🥤 Bebidas naturales</li>
+        </ul>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contacto">
+        <h2>Contacto y Horario</h2>
+        <p>
+            📍 Ciudad ficticia<br>
+            🕒 Lunes a Domingo — 12:00 a 22:00<br>
+            📞 Teléfono: (00) 1234-5678<br>
+            📧 Email: contacto@escorpioenllamas.com
+        </p>
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer>
+        Trabajo escolar — Enseñanza Media | Sitio web ficticio
+    </footer>
+
+</body>
+</html>
